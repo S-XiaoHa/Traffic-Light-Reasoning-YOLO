@@ -1,0 +1,31 @@
+# ROS2 build artifacts
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+venv/
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large model files (optional - uncomment if you don't want to push models)
+# *.onnx
+# *.engine
+# *.pt
+# *.pth
+
+# Temporary files
+*.tmp
+*.log
