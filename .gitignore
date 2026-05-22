@@ -20,11 +20,13 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Large model files (optional - uncomment if you don't want to push models)
-# *.onnx
-# *.engine
-# *.pt
-# *.pth
+# Large model files - DO NOT push
+*.onnx
+*.engine
+*.pt
+*.pth
+*.cache
+model copy/
 
 # Temporary files
 *.tmp
