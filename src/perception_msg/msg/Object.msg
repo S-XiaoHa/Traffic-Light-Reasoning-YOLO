@@ -1,0 +1,14 @@
+uint32 track_id
+uint8 type  
+float32 type_confidence
+Vec3D center 
+Vec3D center_odom
+float32 yaw
+float32 yaw_odom
+Vec3D velocity
+Vec3D velocity_odom
+Vec3D acceleration 
+Vec3D acceleration_odom
+Size3D size
+Trajectory trajectory
+float32[] extend

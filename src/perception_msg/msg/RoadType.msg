@@ -1,0 +1,4 @@
+uint8  TYPE_UNKNOWN = 0
+uint8  TYPE_DIVIDER = 1
+uint8  TYPE_PEDCROSS = 2
+uint8  TYPE_EDGE = 3 

@@ -7,8 +7,8 @@
 #     --saveEngine=workspace/yolov5s.engine
 
 /usr/local/TensorRT-10.13.0.35/bin/trtexec \
-    --onnx=/home/liujie/ros2_ws/src/yoloimage/model/best.onnx \
-    --saveEngine=/home/liujie/ros2_ws/src/yoloimage/model/best.engine \
+    --onnx=/home/liujie/ros2_ws/src/yoloimage/model/epoch55_dual.onnx \
+    --saveEngine=/home/liujie/ros2_ws/src/yoloimage/model/epoch55_dual.engine \
     --fp16
 
 

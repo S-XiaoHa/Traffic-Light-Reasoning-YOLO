@@ -11,6 +11,7 @@
 #include "yolo_image.h"
 #include "CommonStruct.h"
 #include "ReadInitFile.h"
+#include <chrono>
 
 // 定义红绿灯状态结构体（重命名避免冲突，成员名更清晰）
 struct LightState {
@@ -116,7 +117,19 @@ private:
         // 转换ROS图像为cv::Mat
         cv_bridge::CvImageConstPtr cv_ptr = cv_bridge::toCvShare(msg, "rgb8");
         cv::Mat image_ = cv_ptr->image.clone();
+//打印时间
+        auto infer_start = std::chrono::steady_clock::now();
+       
         std::vector<YOLOInferResult> results = model->inference(image_);
+        auto infer_end = std::chrono::steady_clock::now();
+
+        auto infer_ms = std::chrono::duration_cast<std::chrono::milliseconds>(
+        infer_end - infer_start).count();
+
+        std::cout << "inference time: " << infer_ms << " ms" << std::endl;
+
+    
+
         if (initParam1.is_debug) {
             draw_detections(image_, results);
             cv::imshow("recvImage", image_);

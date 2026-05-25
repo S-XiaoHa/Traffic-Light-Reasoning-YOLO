@@ -1,7 +1,12 @@
-int32 id
-int32 type
-int32 status
+uint32 id 
+uint8 type
 float32 type_confidence
+uint8 status
 float32 status_confidence
-perception_msg/Size3D size
-geometry_msgs/Point center
+Size3D size
+Vec3D center
+Vec3D center_odom
+Vec3D center_ego
+uint8 camera_id
+uint8 countdown
+float32[] extend
